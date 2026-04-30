@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的个人介绍</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <h1>你好，我是&nbsp;<span class="highlight">您的名字</span></h1>
+        <p class="tagline">欢迎来到我的个人网页！在这里，您可以了解我的背景、兴趣与经历。</p>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section">
+        <h2>关于我</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              我是一名热爱学习和探索的个人，目前居住在东京。我热衷于技术、旅行以及分享知识。这是一个简洁的个人简介，您可以根据自己的情况进行修改。
+            </p>
+            <p>
+              爱好包括阅读、音乐和烹饪，我相信持续学习可以让生活更加充实。
+            </p>
+          </div>
+          <figure class="about-image">
+            <!-- 使用占位图像，您可以替换为自己的照片或图像 -->
+            <img src="profile-placeholder.png" alt="我的照片占位符" />
+          </figure>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <h2>经历</h2>
+        <div class="experience-list">
+          <article>
+            <h3>公司/项目名称 1</h3>
+            <span class="duration">年份 – 年份</span>
+            <p>
+              简要说明您在该项目或公司的职责与成就。例如：负责开发前端界面，提升用户体验，通过优化流程节约 30% 的时间。
+            </p>
+          </article>
+          <article>
+            <h3>公司/项目名称 2</h3>
+            <span class="duration">年份 – 年份</span>
+            <p>
+              用简洁语言描述您的工作内容或学习经历。突出您在其中学习到的技能或取得的成果。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <h2>技能</h2>
+        <ul class="skills-list">
+          <li>编程语言：Python、JavaScript、Java</li>
+          <li>开发框架：React、Vue、Django</li>
+          <li>工具：Git、Docker、Linux</li>
+          <li>其他：敏捷开发、团队协作、项目管理</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>联系我</h2>
+        <p>
+          如果您想进一步了解我或与我合作，请通过以下方式联系：
+        </p>
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></li>
+          <li>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> 您的名字. 版权所有。</p>
+    </footer>
+
+    <script>
+      // 自动更新年份
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
